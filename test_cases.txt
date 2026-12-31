@@ -1,0 +1,24 @@
+WAREHOUSE ORDER MANAGEMENT AND OPTIMISATION
+
+TEST CASES
+
+1. Order Priority Management
+- Check High, Medium and Low priority orders.
+- Check orders with the same priority.
+- Result: Passed
+
+2. Inventory Management
+- Check successful stock allocation.
+- Check insufficient stock.
+- Check product not found.
+- Result: Passed
+
+3. Warehouse Route Calculation
+- Check shortest route from A to D.
+- Check invalid warehouse location A to E.
+- Result: Passed
+
+4. Package Weight Optimisation
+- Check package selection with 8 kg capacity.
+- Check package selection with 5 kg capacity.
+- Result: Passed

@@ -1,0 +1,170 @@
+Warehouse Order Management and Optimisation
+
+1. ORDER PRIORITY MANAGEMENT
+
+Enter number of orders: 3
+
+Enter Order ID: 101
+Enter Priority (High/Medium/Low): Medium
+
+Enter Order ID: 102
+Enter Priority (High/Medium/Low): High
+
+Enter Order ID: 103
+Enter Priority (High/Medium/Low): Low
+
+Processing Orders:
+Order ID: 102, Priority: High
+Order ID: 101, Priority: Medium
+Order ID: 103, Priority: Low
+
+
+2. INVENTORY MANAGEMENT
+
+Enter number of products: 3
+
+Enter product name: Laptop
+Enter available stock: 5
+
+Enter product name: Mobile
+Enter available stock: 8
+
+Enter product name: Charger
+Enter available stock: 4
+
+Available Products:
+Laptop
+Mobile
+Charger
+
+Enter product name: Laptop
+Enter required quantity: 5
+Stock allocated successfully.
+Remaining stock: 0
+
+Do you want to place another order? (yes/no): yes
+
+Enter product name: Mobile
+Enter required quantity: 3
+Stock allocated successfully.
+Remaining stock: 5
+
+Do you want to place another order? (yes/no): yes
+
+Enter product name: Charger
+Enter required quantity: 8
+Insufficient stock.
+Available stock: 4
+
+Do you want to place another order? (yes/no): yes
+
+Enter product name: Mobile
+Enter required quantity: 2
+Stock allocated successfully.
+Remaining stock: 3
+
+Do you want to place another order? (yes/no): no
+
+
+3. WAREHOUSE ROUTE CALCULATION
+
+Enter starting location: A
+Enter destination location: D
+
+Shortest Route: A -> C -> B -> D
+Total Distance: 8 km
+
+
+4. PACKAGE WEIGHT OPTIMISATION
+
+Enter number of packages: 3
+
+Enter weight of package 1: 3
+Enter value of package 1: 40
+
+Enter weight of package 2: 6
+Enter value of package 2: 70
+
+Enter weight of package 3: 2
+Enter value of package 3: 30
+
+Enter maximum vehicle capacity: 8
+
+Selected Packages:
+Package 2 - Weight: 6 kg, Value: 70
+Package 3 - Weight: 2 kg, Value: 30
+
+Total Weight: 8 kg
+Maximum Total Value: 100
+
+
+ADDITIONAL TEST CASES
+
+TASK 1:
+
+Enter number of orders: 3
+
+Enter Order ID: 201
+Enter Priority: High
+
+Enter Order ID: 202
+Enter Priority: high
+
+Enter Order ID: 203
+Enter Priority: medium
+
+Processing Orders:
+Order ID: 201, Priority: High
+Order ID: 202, Priority: high
+Order ID: 203, Priority: medium
+
+
+TASK 2:
+
+Enter number of products: 2
+
+Enter product name: Harddisk
+Enter available stock: 2
+
+Enter product name: Pendrive
+Enter available stock: 4
+
+Enter product name: Laptop
+Enter required quantity: 1
+
+Product not found in inventory.
+
+
+TASK 3:
+
+Enter starting location: A
+Enter destination location: E
+
+Invalid warehouse location.
+
+
+TASK 4:
+
+Enter number of packages: 3
+
+Enter weight of package 1: 2
+Enter value of package 1: 30
+
+Enter weight of package 2: 3
+Enter value of package 2: 40
+
+Enter weight of package 3: 4
+Enter value of package 3: 50
+
+Enter maximum vehicle capacity: 5
+
+Selected Packages:
+Package 1 - Weight: 2 kg, Value: 30
+Package 2 - Weight: 3 kg, Value: 40
+
+Total Weight: 5 kg
+Maximum Total Value: 70
+
+
+Enter your choice: 5
+Exiting Warehouse Order Management.
